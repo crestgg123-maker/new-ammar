@@ -12150,6 +12150,8 @@ window._libcurlReady = true;
                 return url;
             }
             
+            const searchUrlCache = new Map();
+
             function normUrl(u) {
                 u = (u || "").trim();
                 if (!u) return "";
@@ -12171,7 +12173,17 @@ window._libcurlReady = true;
                         return _p.href;
                     } catch { }
                 }
-                return getSearchBase() + encodeURIComponent(u);
+                const customUrl = selectedEngine === "custom"
+                    ? (() => { try { return ls.getItem(CUSTOM_SEARCH_URL_KEY) || ""; } catch { return ""; } })()
+                    : "";
+                const cacheKey = (selectedEngine || "ddg") + "\n" + customUrl + "\n" + u;
+                let result = searchUrlCache.get(cacheKey);
+                if (!result) {
+                    result = getSearchBase() + encodeURIComponent(u);
+                    if (searchUrlCache.size >= 50) searchUrlCache.delete(searchUrlCache.keys().next().value);
+                    searchUrlCache.set(cacheKey, result);
+                }
+                return result;
             }
 
             var _fpsBaseline = null, _dropCount = 0;
@@ -12193,6 +12205,29 @@ window._libcurlReady = true;
                 inFlight.clear();
                 pendingRequests = 0;
                 updateStats();
+            }
+
+            function abortTabRequests(tabId) {
+                let aborted = 0;
+                for (let i = fetchQueue.length - 1; i >= 0; i--) {
+                    if (fetchQueue[i].tabId === tabId) {
+                        fetchQueue[i].rej(new DOMException('Aborted', 'AbortError'));
+                        fetchQueue.splice(i, 1);
+                        aborted++;
+                    }
+                }
+                for (const [requestUrl, entry] of inFlight.entries()) {
+                    if (entry._tabId === tabId) {
+                        try { entry.controller?.abort(); } catch {}
+                        inFlight.delete(requestUrl);
+                        aborted++;
+                    }
+                }
+                if (aborted) {
+                    pendingRequests = Math.max(0, pendingRequests - aborted);
+                    updateStats();
+                    runQueue();
+                }
             }
 
             // ── Size-validated conditional cache ────────────────────────────────
@@ -18366,6 +18401,11 @@ _VIEWER_DL_JS +
                     log("Invalid URL", "err");
                     return;
                 }
+                if (!_isRetry && !url.startsWith("ammar://")) {
+                    const prevCtrl = tabAbortControllers.get(initiatorTabId);
+                    if (prevCtrl) prevCtrl.abort();
+                    abortTabRequests(initiatorTabId);
+                }
                 const _wasMovies = url === MOVIES_INTERNAL;
                 if (_wasMovies) url = MOVIES_EMBED_URL;
                 {
@@ -20276,7 +20316,11 @@ _VIEWER_DL_JS +
             $("go").addEventListener("mousedown", e => { e.preventDefault(); e.stopPropagation(); });
             $("go").onclick = () => go(urlInput.value);
             urlInput.onkeydown = e => {
-                if (e.key === "Enter") go(urlInput.value);
+                if (e.key === "Enter") {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    go(urlInput.value);
+                }
             };
 
             if (findBtn) findBtn.onclick = () => toggleFindBar();
@@ -35034,7 +35078,14 @@ Pong = {
   home.getElementById('wOk').onclick = closeWelcome;
   welcome.addEventListener('click', e => { if (e.target === welcome) closeWelcome(); });
   welcome.addEventListener('keydown', e => { if (e.key === 'Escape') closeWelcome(); });
-  home.getElementById('search').addEventListener('keydown', e => { if (e.key === 'Enter') { go(e.target.value); e.target.value = ''; } });
+  home.getElementById('search').addEventListener('keydown', e => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      e.stopPropagation();
+      go(e.target.value);
+      e.target.value = '';
+    }
+  });
 
   /* settings (the toolbar's settings button became the AI button; settings live
      behind the home page gear, Alt+, and ammar://settings) */
