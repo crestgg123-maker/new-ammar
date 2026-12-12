@@ -4922,48 +4922,7 @@ h1 b{color:var(--accent);font-weight:700}
 #homeBgPop label{display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:12.5px;font-weight:600}
 #homeBgPop input[type=range]{width:100%;accent-color:var(--accent)}
 #homeBgPop .err{margin:0;color:#D64545;font-size:12.5px}
-#deskMenu{position:absolute;z-index:5;inset:0 0 auto;height:38px;display:flex;align-items:center;gap:12px;padding:0 14px;background:rgba(15,17,24,.4);border-bottom:1px solid rgba(255,255,255,.14);color:var(--ink);font:600 12px var(--ui);backdrop-filter:blur(18px) saturate(1.35);-webkit-backdrop-filter:blur(18px) saturate(1.35);text-shadow:0 1px 5px rgba(0,0,0,.4)}
-#deskMenu button{border:0;border-radius:7px;padding:5px 8px;background:transparent;color:inherit;font:inherit;cursor:pointer}
-#deskMenu button:hover{background:rgba(255,255,255,.14)}
-#deskMenu .desk-brand{font-size:16px}
-#deskMenu .desk-name{font-weight:700}
-#deskMenu .desk-spacer{flex:1}
-#deskClock{font-variant-numeric:tabular-nums}
-#deskIcons{position:absolute;z-index:2;top:50px;left:12px;display:grid;gap:5px}
-.desk-app{width:72px;min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:4px;border:1px solid transparent;border-radius:12px;background:transparent;color:#fff;font:500 10.5px var(--ui);text-shadow:0 1px 4px rgba(0,0,0,.85);cursor:pointer}
-.desk-app:hover,.desk-app:focus-visible{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.24)}
-.desk-app i{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;background:linear-gradient(145deg,rgba(255,255,255,.35),rgba(20,25,40,.76));box-shadow:0 6px 18px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.35);font-size:18px}
-.desk-app[data-desk-app="games"] i,#deskDock [data-desk-app="games"]{color:#f7c85e}
-.desk-app[data-desk-app="terminal"] i,#deskDock [data-desk-app="terminal"]{color:#8af0b0}
-.desk-app[data-desk-app="youtube"] i,#deskDock [data-desk-app="youtube"]{color:#ff6b68}
-.desk-app[data-desk-app="wallpaper"] i,#deskDock [data-desk-app="wallpaper"]{color:#8dd9ff}
-#deskDock{position:absolute;z-index:5;left:50%;bottom:12px;display:flex;align-items:end;gap:6px;max-width:calc(100% - 24px);padding:7px 9px;border:1px solid rgba(255,255,255,.24);border-radius:17px;background:rgba(24,27,36,.5);box-shadow:0 12px 32px rgba(0,0,0,.32);backdrop-filter:blur(22px) saturate(1.4);-webkit-backdrop-filter:blur(22px) saturate(1.4);transform:translateX(-50%)}
-#deskDock button{width:45px;height:45px;display:grid;place-items:center;padding:0;border:1px solid rgba(255,255,255,.3);border-radius:13px;background:linear-gradient(145deg,rgba(255,255,255,.3),rgba(28,32,45,.8));color:#fff;box-shadow:0 5px 12px rgba(0,0,0,.26),inset 0 1px rgba(255,255,255,.32);font-size:19px;cursor:pointer;transition:transform .14s,filter .14s}
-#deskDock button:hover{transform:translateY(-5px) scale(1.08);filter:brightness(1.12)}
-#newtab{padding-bottom:78px}
-.desk-flyout{position:absolute;z-index:8;top:46px;right:12px;width:min(280px,calc(100% - 24px));display:flex;flex-direction:column;gap:9px;padding:14px;border:1px solid var(--line);border-radius:14px;background:rgba(12,10,23,.94);color:var(--ink);box-shadow:var(--shadow);backdrop-filter:blur(20px)}
-.desk-flyout[hidden]{display:none}
-.desk-flyout .note{margin:0;color:var(--muted);font-size:12px}
-.desk-flyout .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
-.desk-flyout .grid button{aspect-ratio:1.4;padding:0;border:2px solid var(--line);border-radius:8px;background:var(--sw);cursor:pointer}
-.desk-flyout .grid button.on{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
-.desk-flyout .grid button.none{background:var(--page);color:var(--muted);font:600 11px var(--ui)}
-.desk-flyout .up{height:34px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:600 13px var(--ui);cursor:pointer}
-.desk-flyout label{display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:12.5px;font-weight:600}
-.desk-flyout input[type=range]{width:100%;accent-color:var(--accent)}
-.desk-flyout .err{margin:0;color:#D64545;font-size:12.5px}
-#deskTerminal{position:absolute;z-index:10;top:50%;left:50%;width:min(620px,calc(100% - 32px));height:min(420px,calc(100% - 110px));flex-direction:column;overflow:hidden;border:1px solid rgba(255,255,255,.2);border-radius:14px;background:rgba(14,16,22,.95);color:#e8ebf2;box-shadow:0 24px 80px rgba(0,0,0,.52);backdrop-filter:blur(24px);transform:translate(-50%,-50%)}
-#deskTerminal:not([hidden]){display:flex}
-.desk-terminal-head{height:38px;flex:none;display:flex;align-items:center;gap:7px;padding:0 12px;border-bottom:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.045)}
-.desk-terminal-head b{flex:1;color:#c9cdd7;text-align:center;font:600 12px var(--ui)}
-.desk-terminal-head button{width:25px;height:25px;border:0;border-radius:6px;background:transparent;color:#adb3c0;cursor:pointer}
-.desk-terminal-head button:hover{background:rgba(255,255,255,.12);color:#fff}
-.desk-dot{width:11px;height:11px;border-radius:50%}.desk-dot.red{background:#ff6058}.desk-dot.yellow{background:#ffbd2e}.desk-dot.green{background:#28c840}
-#deskTerminalOutput{flex:1;overflow:auto;margin:0;padding:14px 16px 8px;color:#c9d2d0;font:12px/1.65 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
-#deskTerminalForm{display:flex;gap:8px;align-items:center;padding:10px 14px 14px;color:#93e8a7;font:12px var(--mono)}
-#deskTerminalInput{flex:1;min-width:0;border:0;outline:0;background:transparent;color:#eff5f0;font:inherit}
-@media(max-width:600px){#deskMenu{height:34px;gap:4px;padding:0 7px}#deskMenu button{padding:5px;font-size:11px}#deskMenu button[data-desk-app="games"],#deskMenu button[data-desk-app="terminal"],#deskMenu button[data-desk-app="youtube"]{display:none}.desk-name{display:none}#deskIcons{display:none}#deskDock{bottom:7px;gap:4px;padding:5px;border-radius:14px}#deskDock button{width:39px;height:39px;border-radius:11px;font-size:17px}#newtab{padding-bottom:70px}}
-#homeSettings{position:absolute;z-index:6;top:calc(max(14px,env(safe-area-inset-top,0px)) + 48px);right:14px;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:var(--surface)}
+#homeSettings{position:relative;z-index:2;top:auto;right:auto;width:96px;height:104px;flex:none;border:1px solid transparent;border-radius:15px;background:transparent}
 #homeDiscord{display:none!important;position:absolute;top:calc(max(14px,env(safe-area-inset-top,0px)) + 50px);right:14px;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:var(--surface)}
 #homeDiscord:hover:not(:disabled){background:#5865F2;border-color:#5865F2;color:#fff}
 /* Discord logo from the Font Awesome brands font the main page already loads */
@@ -5468,6 +5427,126 @@ kbd{display:inline-block;min-width:20px;padding:0 5px;border:1px solid var(--lin
 @media (max-width:420px){
   .tb{min-width:64px}
   .tt{font-size:12px}
+}
+
+/* Desktop home */
+#newtab{display:block;position:absolute;inset:0;overflow:hidden;padding:0;background:#05070d}
+#newtab:not(.hasbg){background:radial-gradient(ellipse at 68% 42%,rgba(22,81,104,.34),transparent 36%),radial-gradient(ellipse at 86% 20%,rgba(89,38,116,.26),transparent 34%),radial-gradient(ellipse at 18% 82%,rgba(17,89,71,.18),transparent 38%),linear-gradient(145deg,#080b12,#030509 72%)}
+#newtab::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:radial-gradient(rgba(220,237,255,.32) .7px,transparent .8px);background-size:39px 39px;opacity:.12;mask-image:linear-gradient(90deg,transparent 15%,#000 55%,transparent)}
+#newtab.hasbg::before{background:linear-gradient(180deg,rgba(0,0,0,.14),rgba(0,0,0,.28));background-image:none;opacity:1;mask-image:none}
+#newtab .ammar-logo,#newtab #tag{display:none!important}
+#deskClock{position:absolute;z-index:1;top:7%;left:50%;transform:translateX(-50%);color:#fff;font:700 clamp(52px,7vw,88px)/1 var(--ui);letter-spacing:-.065em;text-shadow:0 6px 36px rgba(0,0,0,.55);font-variant-numeric:tabular-nums;white-space:nowrap}
+#deskDate{position:absolute;z-index:1;top:calc(7% + clamp(58px,7.4vw,92px));left:50%;transform:translateX(-50%);color:rgba(255,255,255,.75);font:700 12px/1.5 var(--ui);letter-spacing:.24em;text-align:center;text-shadow:0 2px 12px #000;white-space:nowrap}
+#deskIcons{position:absolute;z-index:2;top:44px;left:28px;display:grid;grid-template-columns:repeat(5,92px);grid-auto-rows:108px;gap:12px 18px;max-width:calc(100% - 40px);overflow:visible}
+.desk-app{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:7px;width:92px;height:108px;padding:0;border:0;border-radius:14px;background:transparent;color:#fff;font:500 12px/1.2 var(--ui);text-align:center;text-shadow:0 2px 7px rgba(0,0,0,.9);cursor:pointer}
+.desk-app-icon{display:grid;place-items:center;width:78px;height:78px;flex:none;border:1px solid rgba(255,255,255,.19);border-radius:22px;background:radial-gradient(circle at 76% 18%,color-mix(in srgb,var(--tile-accent,#9bb8ff) 34%,transparent),transparent 54%),linear-gradient(145deg,rgba(255,255,255,.16),rgba(13,16,24,.87) 65%);box-shadow:0 10px 24px rgba(0,0,0,.48),inset 0 1px rgba(255,255,255,.2);color:var(--tile-accent,#9bb8ff);transition:transform .16s,box-shadow .16s,background .16s}
+.desk-app-icon svg{width:30px;height:30px;filter:drop-shadow(0 2px 8px color-mix(in srgb,var(--tile-accent,#9bb8ff) 45%,transparent))}
+.desk-app-name{max-width:92px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.desk-app:hover .desk-app-icon,.desk-app:focus-visible .desk-app-icon{transform:translateY(-3px) scale(1.04);border-color:rgba(255,255,255,.42);box-shadow:0 14px 30px rgba(0,0,0,.55),0 0 24px color-mix(in srgb,var(--tile-accent,#9bb8ff) 24%,transparent),inset 0 1px rgba(255,255,255,.26)}
+.desk-app:focus-visible{outline:0}
+#homeSettings{position:relative!important;z-index:2;top:auto!important;right:auto!important;width:92px;height:108px;flex:none;border:0!important;border-radius:14px!important;background:transparent!important;color:#fff!important}
+#deskSearchArea{position:absolute;z-index:2;top:54%;left:61%;transform:translateY(-50%);width:min(500px,35vw);padding:19px;border:1px solid rgba(255,255,255,.16);border-radius:20px;background:rgba(7,11,17,.57);box-shadow:0 22px 65px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.09);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.desk-search-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;color:rgba(255,255,255,.68);font:700 10px var(--ui);letter-spacing:.16em}
+.desk-search-title span:last-child{padding:3px 7px;border:1px solid rgba(255,255,255,.17);border-radius:6px;color:rgba(255,255,255,.5);font-size:9px}
+#sbox{position:relative;width:100%;margin:0}
+#sbox svg{position:absolute;left:17px;top:50%;transform:translateY(-50%);color:rgba(255,255,255,.6);pointer-events:none}
+#sbox #search{width:100%;height:48px;padding:0 18px 0 47px;border:1px solid rgba(255,255,255,.18);border-radius:13px;outline:0;background:rgba(255,255,255,.09);color:#fff;font:500 14px var(--ui);box-shadow:none}
+#sbox #search::placeholder{color:rgba(255,255,255,.52)}
+#sbox #search:focus{border-color:rgba(138,208,255,.75);box-shadow:0 0 0 3px rgba(100,185,255,.16)}
+#chips{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:7px;width:100%;max-height:76px;overflow:auto;margin-top:12px}
+#chips button,#chips a,.chip{height:31px;padding:0 11px;border:1px solid rgba(255,255,255,.14)!important;border-radius:10px;background:rgba(255,255,255,.07)!important;color:rgba(255,255,255,.86)!important;font-size:11px}
+#chips button:hover,#chips a:hover,.chip:hover{background:rgba(255,255,255,.15)!important;border-color:rgba(255,255,255,.32)!important}
+#addSc{width:100%;margin:10px 0 0;padding:10px;border-color:rgba(255,255,255,.18);background:rgba(10,14,22,.95)}
+#homeSettings .desk-app-icon{--tile-accent:#64e3a0}
+#deskTaskbar{position:absolute;z-index:8;inset:auto 0 0;display:flex;align-items:center;gap:13px;height:64px;padding:0 18px max(0px,env(safe-area-inset-bottom,0px));border-top:1px solid rgba(255,255,255,.13);background:rgba(15,19,27,.88);box-shadow:0 -10px 36px rgba(0,0,0,.22);color:#d7dbe2;backdrop-filter:blur(22px) saturate(1.25);-webkit-backdrop-filter:blur(22px) saturate(1.25)}
+#deskTaskbar button{color:inherit;cursor:pointer}
+.desk-start{display:grid;place-items:center;width:38px;height:38px;flex:none;border:0;border-radius:10px;background:transparent;color:#37dd91!important}
+.desk-start:hover,.desk-task-app:hover,.desk-status-button:hover{background:rgba(255,255,255,.1)}
+.desk-task-divider{width:1px;height:30px;flex:none;background:rgba(255,255,255,.13)}
+#deskTaskApps{display:flex;align-items:center;gap:3px;min-width:0;overflow:auto;scrollbar-width:none}
+#deskTaskApps::-webkit-scrollbar{display:none}
+.desk-task-app{display:flex;align-items:center;gap:8px;height:42px;padding:0 10px;border:0;border-radius:9px;background:transparent;color:rgba(238,241,247,.72)!important;font:500 12px var(--ui);white-space:nowrap;transition:background .15s,color .15s}
+.desk-task-app:hover{color:#fff!important}
+.desk-task-app svg{flex:none;color:var(--tile-accent,#d4d8df)}
+.desk-task-app[data-desk-app="games"] svg{color:#f4c95d}
+.desk-task-app[data-desk-app="youtube"] svg{color:#ff5757}
+.desk-task-app[data-desk-app="music"] svg{color:#67e7bd}
+.desk-task-spacer{flex:1}
+#deskStatus{display:flex;align-items:center;gap:4px;flex:none}
+.desk-status-button{display:grid;place-items:center;width:34px;height:34px;border:0;border-radius:8px;background:transparent}
+#deskTaskClock{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;min-width:88px;height:42px;padding:0 8px;border:0;border-radius:8px;background:transparent;font:500 12px/1.3 var(--ui);font-variant-numeric:tabular-nums}
+#deskTaskClock:hover{background:rgba(255,255,255,.1)}
+#deskTaskDate{color:rgba(230,235,243,.58);font-size:10px}
+#homeUpd{position:static!important;top:auto!important;right:auto!important;width:34px;height:34px;border:0!important;border-radius:8px!important;background:transparent!important;color:rgba(238,241,247,.75)!important}
+#homeUpd:hover{background:rgba(255,255,255,.1);color:#fff}
+#homeUpdPop{top:auto;right:52px;bottom:72px;z-index:15}
+#wx{z-index:2;left:24px;bottom:82px;color:#fff;text-shadow:0 2px 8px #000}
+#wxDate{color:rgba(255,255,255,.75)}
+#wxWeather{pointer-events:auto}
+.desk-flyout{position:absolute;z-index:14;top:48px;right:16px;display:flex;flex-direction:column;gap:10px;width:min(300px,calc(100% - 24px));padding:16px;border:1px solid rgba(255,255,255,.17);border-radius:16px;background:rgba(15,19,27,.94);color:#f5f7fa;box-shadow:0 18px 55px rgba(0,0,0,.5);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+.desk-flyout[hidden]{display:none}
+.desk-flyout-bottom{top:auto;right:14px;bottom:74px}
+.desk-flyout>b{font:700 15px var(--ui)}
+.desk-flyout p{margin:0;color:rgba(235,240,247,.62);font-size:12px;line-height:1.5}
+.desk-flyout>button{display:flex;align-items:center;gap:10px;min-height:42px;padding:0 10px;border:1px solid rgba(255,255,255,.1);border-radius:10px;background:rgba(255,255,255,.06);color:inherit;font:500 13px var(--ui);text-align:left}
+.desk-flyout>button:hover{background:rgba(255,255,255,.13)}
+#deskCalendarGrid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+#deskCalendarGrid span{display:grid;place-items:center;min-height:30px;border-radius:8px;color:rgba(238,242,248,.82);font-size:12px}
+#deskCalendarGrid .desk-cal-dow{min-height:24px;color:rgba(238,242,248,.46);font-size:10px;font-weight:700}
+#deskCalendarGrid .today{background:#45d99b;color:#07130e;font-weight:800}
+#deskTerminal{position:absolute;z-index:16;top:50%;left:50%;display:none;flex-direction:column;width:min(620px,calc(100% - 32px));height:min(420px,calc(100% - 110px));overflow:hidden;border:1px solid rgba(255,255,255,.2);border-radius:16px;background:rgba(12,15,21,.97);color:#e8ebf2;box-shadow:0 24px 80px rgba(0,0,0,.62);transform:translate(-50%,-50%);backdrop-filter:blur(24px)}
+#deskTerminal:not([hidden]){display:flex}
+.desk-terminal-head{height:40px;flex:none;display:flex;align-items:center;gap:8px;padding:0 12px;border-bottom:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.045)}
+.desk-terminal-head b{flex:1;color:#c9cdd7;text-align:center;font:600 12px var(--ui)}
+.desk-terminal-head button{display:grid;place-items:center;width:28px;height:28px;border:0;border-radius:7px;background:transparent;color:#adb3c0}
+.desk-terminal-head button:hover{background:rgba(255,255,255,.12);color:#fff}
+.desk-dot{width:11px;height:11px;border-radius:50%}.desk-dot.red{background:#ff6058}.desk-dot.yellow{background:#ffbd2e}.desk-dot.green{background:#28c840}
+#deskTerminalOutput{flex:1;overflow:auto;margin:0;padding:16px;color:#c9d2d0;font:12px/1.65 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+#deskTerminalForm{display:flex;align-items:center;gap:8px;padding:10px 14px 14px;color:#93e8a7;font:12px var(--mono)}
+#deskTerminalInput{flex:1;min-width:0;border:0;outline:0;background:transparent;color:#eff5f0;font:inherit}
+@media(max-width:1100px){
+  #deskTaskApps .desk-task-app{width:40px;justify-content:center;padding:0}
+  #deskTaskApps .desk-task-app span{display:none}
+  #deskIcons{grid-template-columns:repeat(4,82px);grid-auto-rows:100px;gap:8px 12px;left:18px}
+  .desk-app{width:82px;height:100px}
+  .desk-app-icon{width:70px;height:70px;border-radius:20px}
+  #deskSearchArea{left:55%;width:min(440px,42vw)}
+}
+@media(max-width:700px){
+  #deskClock{top:5%;font-size:clamp(44px,12vw,68px)}
+  #deskDate{top:calc(5% + clamp(50px,13vw,74px));max-width:90%;font-size:9px;letter-spacing:.16em}
+  #deskIcons{top:132px;left:10px;grid-template-columns:repeat(5,minmax(54px,1fr));grid-auto-rows:82px;gap:5px 2px;width:calc(100% - 20px);max-width:440px}
+  .desk-app{width:100%;height:82px;gap:4px;font-size:10px}
+  .desk-app-icon{width:54px;height:54px;border-radius:16px}
+  .desk-app-icon svg{width:24px;height:24px}
+  #homeSettings{width:100%;height:82px}
+  .desk-app-name{max-width:100%;font-size:9px}
+  #deskSearchArea{top:auto;left:50%;bottom:78px;transform:translateX(-50%);width:calc(100% - 24px);max-width:500px;padding:12px;border-radius:15px}
+  .desk-search-title{margin-bottom:8px}
+  #sbox #search{height:42px}
+  #chips{max-height:32px;overflow:hidden;margin-top:8px}
+  #chips button,#chips a,.chip{height:28px;padding:0 8px;font-size:10px}
+  #deskTaskbar{height:58px;gap:6px;padding:0 7px max(0px,env(safe-area-inset-bottom,0px))}
+  .desk-start{width:34px;height:34px}
+  .desk-task-divider{height:24px}
+  #deskTaskApps{gap:0}
+  #deskTaskApps .desk-task-app{width:34px;height:36px}
+  #deskStatus{gap:0}
+  .desk-status-button{width:29px;height:32px}
+  #deskTaskClock{min-width:62px;padding:0 4px;font-size:10px}
+  #deskTaskDate{font-size:9px}
+  #homeUpd{display:none}
+  #homeUpdPop{right:10px;bottom:64px;width:min(270px,calc(100% - 20px))}
+  #wx{left:12px;bottom:64px}
+  #wxTime{font-size:22px}
+}
+@media(max-width:400px){
+  #deskIcons{grid-template-columns:repeat(5,minmax(48px,1fr));grid-auto-rows:76px;top:126px}
+  .desk-app{height:76px}
+  .desk-app-icon{width:49px;height:49px;border-radius:14px}
+  #homeSettings{height:76px}
+  #deskTaskApps .desk-task-app{width:30px}
+  .desk-task-divider{display:none}
 }
 </script>
 </head>
@@ -32699,48 +32778,91 @@ Pong = {
   const [homeHost, home] = mk('vx-home', view);
   Object.assign(homeHost.style, { position: 'absolute', inset: '0', zIndex: '20', display: 'none' });
   const SITES = [['DuckDuckGo', 'https://duckduckgo.com'], ['Wikipedia', 'https://wikipedia.org'], ['YouTube', 'https://youtube.com'], ['GitHub', 'https://github.com'], ['Reddit', 'https://reddit.com']];
+  const DESK_PATHS = {
+    youtube: '<rect x="3" y="5" width="18" height="14" rx="4"></rect><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"></path>',
+    browser: '<circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18"></path>',
+    store: '<path d="M4 10h16l-1 10H5L4 10Z"></path><path d="M8 10V7a4 4 0 018 0v3M9 14v2M15 14v2"></path>',
+    files: '<path d="M3 7a2 2 0 012-2h5l2 2h7a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V7Z"></path><path d="M3 10h18"></path>',
+    terminal: '<rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="m7 9 3 3-3 3M12 15h5"></path>',
+    calculator: '<rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 11h1M12 11h1M16 11h.01M8 15h1M12 15h1M16 15h.01M8 18h1M12 18h1M16 18h.01"></path>',
+    anime: '<path d="M3 12s3.2-5 9-5 9 5 9 5-3.2 5-9 5-9-5-9-5Z"></path><circle cx="12" cy="12" r="2.2"></circle><path d="M5 5l1.5 1.5M19 5l-1.5 1.5"></path>',
+    code: '<path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path>',
+    mirrors: '<path d="M10 13a5 5 0 007.1 0l2-2a5 5 0 00-7.1-7.1l-1.1 1.1"></path><path d="M14 11a5 5 0 00-7.1 0l-2 2a5 5 0 007.1 7.1l1.1-1.1"></path>',
+    wallpaper: '<rect x="3" y="4" width="18" height="16" rx="2"></rect><circle cx="8.5" cy="9" r="1.5"></circle><path d="m21 15-5-5L5 19"></path>'
+  };
+  const DESK_TILES = [
+    ['games', 'Games', ICON.pad, '#f4c95d'], ['youtube', 'YouTube', DESK_PATHS.youtube, '#ff5757'],
+    ['browser', 'Browser', DESK_PATHS.browser, '#7fd4ff'], ['store', 'Store', DESK_PATHS.store, '#f1a95e'],
+    ['movies', 'Movies', ICON.film, '#ff8b67'], ['music', 'Music', ICON.music, '#67e7bd'],
+    ['files', 'Files', DESK_PATHS.files, '#9bb8ff'], ['terminal', 'Terminal', DESK_PATHS.terminal, '#80e7a5'],
+    ['calculator', 'Calculator', DESK_PATHS.calculator, '#f5cf72'], ['anime', 'Anime', DESK_PATHS.anime, '#e5a5ff'],
+    ['ai', 'AI', ICON.spark, '#e7a7ff'], ['code', 'Code', DESK_PATHS.code, '#71d5ed'],
+    ['mirrors', 'Mirrors', DESK_PATHS.mirrors, '#69e1a1'], ['wallpaper', 'Wallpapers', DESK_PATHS.wallpaper, '#8dd9ff']
+  ];
+  const deskIcon = (path, size = 28) => SVG(path, size, 1.8).replace('<svg ', '<svg aria-hidden="true" ');
+  const deskTile = ([id, label, path, color]) => `<button type="button" class="desk-app" data-desk-app="${id}" style="--tile-accent:${color}" aria-label="${label}"><span class="desk-app-icon">${deskIcon(path)}</span><span class="desk-app-name">${label}</span></button>`;
+  const DESK_TASK_APPS = ['games', 'movies', 'anime', 'youtube', 'music', 'ai', 'browser', 'files', 'code'];
+  const deskTaskApp = id => {
+    const tile = DESK_TILES.find(x => x[0] === id);
+    return `<button type="button" class="desk-task-app" data-desk-app="${id}" style="--tile-accent:${tile[3]}" title="${tile[1]}" aria-label="${tile[1]}">${deskIcon(tile[2], 20)}<span>${tile[1]}</span></button>`;
+  };
   home.innerHTML += `<div id="newtab">
-    <nav id="deskMenu" aria-label="Desktop apps">
-      <button class="desk-brand" type="button" data-desk-app="search" title="Focus search"><i class="fab fa-apple" aria-hidden="true"></i></button>
-      <span class="desk-name">Ammar Desktop</span>
-      <button type="button" data-desk-app="games">Games</button>
-      <button type="button" data-desk-app="terminal">Terminal</button>
-      <button type="button" data-desk-app="youtube">YouTube</button>
-      <span class="desk-spacer"></span><span id="deskClock" aria-live="off"></span>
-      <button type="button" data-desk-app="wallpaper" title="Change wallpaper" aria-label="Change wallpaper"><i class="fas fa-image"></i></button>
-    </nav>
-    <div id="deskIcons" aria-label="Desktop shortcuts">
-      <button type="button" class="desk-app" data-desk-app="games"><i class="fas fa-gamepad" aria-hidden="true"></i><span>Games</span></button>
-      <button type="button" class="desk-app" data-desk-app="terminal"><i class="fas fa-terminal" aria-hidden="true"></i><span>Terminal</span></button>
-      <button type="button" class="desk-app" data-desk-app="youtube"><i class="fab fa-youtube" aria-hidden="true"></i><span>YouTube</span></button>
-      <button type="button" class="desk-app" data-desk-app="wallpaper"><i class="fas fa-images" aria-hidden="true"></i><span>Wallpapers</span></button>
+    <section class="desk-clock-panel" aria-live="off"><div id="deskClock"></div><div id="deskDate"></div></section>
+    <div id="deskIcons" aria-label="Desktop apps">
+      ${DESK_TILES.map(deskTile).join('')}
+      <button type="button" class="desk-app" id="homeSettings" aria-label="Settings"><span class="desk-app-icon" style="--tile-accent:#64e3a0">${deskIcon(ICON.gear)}</span><span class="desk-app-name">Settings</span></button>
     </div>
-    <div id="deskDock" role="toolbar" aria-label="Desktop dock">
-      <button type="button" data-desk-app="search" title="Search" aria-label="Focus search"><i class="fas fa-compass"></i></button>
-      <button type="button" data-desk-app="games" title="Games" aria-label="Open games"><i class="fas fa-gamepad"></i></button>
-      <button type="button" data-desk-app="terminal" title="Terminal" aria-label="Open terminal"><i class="fas fa-terminal"></i></button>
-      <button type="button" data-desk-app="youtube" title="YouTube" aria-label="Open YouTube"><i class="fab fa-youtube"></i></button>
-      <button type="button" data-desk-app="wallpaper" title="Change wallpaper" aria-label="Change wallpaper"><i class="fas fa-image"></i></button>
+    <section id="deskSearchArea" aria-label="Web search">
+      <div class="desk-search-title"><span>AMMAR SEARCH</span><span>WEB</span></div>
+      <div id="sbox">${SVG('<circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path>', 18, 1.8)}<input id="search" placeholder="Search the web or enter a URL" spellcheck="false" autocomplete="off"></div>
+      <div id="chips"></div>
+      <form id="addSc" hidden autocomplete="off">
+        <input id="scName" placeholder="Name" maxlength="24" spellcheck="false">
+        <input id="scUrl" placeholder="Address, e.g. example.com" spellcheck="false">
+        <div class="addBtns"><button type="button" id="scCancel">Cancel</button><button type="submit" id="scSave">Add</button></div>
+      </form>
+    </section>
+    <div id="deskTaskbar" role="toolbar" aria-label="Desktop taskbar">
+      <button type="button" class="desk-start" data-desk-app="browser" title="Search" aria-label="Open search">${deskIcon('<rect x="4" y="4" width="6" height="6" rx="1"></rect><rect x="14" y="4" width="6" height="6" rx="1"></rect><rect x="4" y="14" width="6" height="6" rx="1"></rect><rect x="14" y="14" width="6" height="6" rx="1"></rect>', 22)}</button>
+      <span class="desk-task-divider" aria-hidden="true"></span>
+      <nav id="deskTaskApps" aria-label="Pinned apps">${DESK_TASK_APPS.map(deskTaskApp).join('')}</nav>
+      <span class="desk-task-spacer"></span>
+      <div id="deskStatus">
+        <button type="button" class="desk-status-button" data-desk-app="quicksettings" title="Quick settings" aria-label="Quick settings">${deskIcon('<path d="M5 8a10 10 0 0114 0M8 11a6 6 0 018 0M11 14a2 2 0 012 0"></path><path d="M12 18h.01"></path>', 20)}</button>
+        <button type="button" class="desk-status-button" data-desk-app="quicksettings" title="Sound and display" aria-label="Sound and display">${deskIcon('<path d="M4 10v4h3l5 4V6l-5 4H4ZM16 9a5 5 0 010 6M18 6a9 9 0 010 12"></path>', 20)}</button>
+        <button type="button" id="deskTaskClock" data-desk-app="calendar" title="Open calendar" aria-label="Open calendar"><span id="deskTaskTime"></span><span id="deskTaskDate"></span></button>
+        <button type="button" class="desk-status-button" data-desk-app="notifications" title="Notifications" aria-label="Notifications">${deskIcon('<path d="M18 9a6 6 0 00-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"></path>', 19)}</button>
+        <button type="button" class="ico" id="homeUpd" title="Check for updates" aria-label="Check for updates" aria-haspopup="dialog" aria-expanded="false">${SVG('<path d="M12 4v11"></path><path d="M7 10.5l5 5 5-5"></path><path d="M5 20h14"></path>', 18)}</button>
+      </div>
+    </div>
+    <div id="homeUpdPop" hidden role="dialog" aria-label="Updates" aria-live="polite"></div>
+    <div id="deskQuickPanel" class="desk-flyout desk-flyout-bottom" hidden role="dialog" aria-label="Quick settings">
+      <b>Quick settings</b>
+      <button type="button" data-desk-app="wallpaper">${deskIcon(DESK_PATHS.wallpaper, 18)} Change wallpaper</button>
+      <button type="button" data-desk-app="settings">${deskIcon(ICON.gear, 18)} Proxy and settings</button>
+      <p>Network and sound are controlled by your device.</p>
+    </div>
+    <div id="deskCalendar" class="desk-flyout desk-flyout-bottom" hidden role="dialog" aria-label="Calendar">
+      <b id="deskCalendarTitle"></b><div id="deskCalendarGrid"></div>
+    </div>
+    <div id="deskNotifications" class="desk-flyout desk-flyout-bottom" hidden role="dialog" aria-label="Notifications">
+      <b>Notifications</b><p class="note">You're all caught up.</p>
     </div>
     <div id="homeBgPop" class="desk-flyout" hidden></div>
     <section id="deskTerminal" role="dialog" aria-label="Terminal" hidden>
-      <div class="desk-terminal-head"><span class="desk-dot red"></span><span class="desk-dot yellow"></span><span class="desk-dot green"></span><b>Terminal</b><button type="button" id="deskTerminalClose" aria-label="Close terminal"><i class="fas fa-xmark"></i></button></div>
+      <div class="desk-terminal-head"><span class="desk-dot red"></span><span class="desk-dot yellow"></span><span class="desk-dot green"></span><b>Terminal</b><button type="button" id="deskTerminalClose" aria-label="Close terminal">${deskIcon('<path d="M6 6l12 12M18 6 6 18"></path>', 16)}</button></div>
       <pre id="deskTerminalOutput" role="log" aria-live="polite">Ammar mini terminal
 Type "help" to see available commands.</pre>
       <form id="deskTerminalForm" autocomplete="off"><label for="deskTerminalInput">guest@ammar:~$</label><input id="deskTerminalInput" spellcheck="false" autocomplete="off"></form>
     </section>
-    <button class="ico" id="homeUpd" title="Check for updates" aria-label="Check for updates" aria-haspopup="dialog" aria-expanded="false">${SVG('<path d="M12 4v11"></path><path d="M7 10.5l5 5 5-5"></path><path d="M5 20h14"></path>', 18)}</button><div id="homeUpdPop" hidden role="dialog" aria-label="Updates" aria-live="polite"></div><input type="file" id="homeBgFile" accept="image/png,image/jpeg,image/webp,image/gif,image/avif,image/bmp" hidden><button class="ico" id="homeSettings" title="Settings" aria-label="Settings">${SVG(ICON.gear, 18)}</button><button class="ico" id="homeDiscord" title="Join the Discord" aria-label="Join the Discord"><span class="dc" aria-hidden="true"></span></button><h1 class="ammar-logo">ammar <b>proxy</b><small>v4.0</small></h1><p id="tag"></p>
-    <div id="sbox">${SVG('<circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path>', 18, 1.8)}<input id="search" placeholder="Where to?" spellcheck="false" autocomplete="off"></div>
-    <div id="chips"></div>
+    <input type="file" id="homeBgFile" accept="image/png,image/jpeg,image/webp,image/gif,image/avif,image/bmp" hidden>
+    <button class="ico" id="homeDiscord" title="Join the Discord" aria-label="Join the Discord"><span class="dc" aria-hidden="true"></span></button>
+    <h1 class="ammar-logo">ammar <b>proxy</b><small>v4.0</small></h1><p id="tag"></p>
     <div id="homeAd" hidden><button type="button" class="adLink"><img alt="" decoding="async" referrerpolicy="no-referrer"><span class="adTitle"></span></button><span class="adTag">Ad</span></div>
     <div id="wx" hidden><div id="wxTime"></div><div id="wxDate"></div><button type="button" id="wxWeather"></button></div>
     <button type="button" id="online" hidden aria-haspopup="dialog" aria-expanded="false"><i aria-hidden="true"></i><span id="onlineN"></span></button>
     <div id="onlinePop" hidden role="dialog" aria-label="Online now"></div>
-    <form id="addSc" hidden autocomplete="off">
-      <input id="scName" placeholder="Name" maxlength="24" spellcheck="false">
-      <input id="scUrl" placeholder="Address, e.g. example.com" spellcheck="false">
-      <div class="addBtns"><button type="button" id="scCancel">Cancel</button><button type="submit" id="scSave">Add</button></div>
-    </form></div>
+  </div>
     <div id="welcome" hidden role="dialog" aria-modal="true" aria-labelledby="wTitle"><div class="wcard">
       <h2 id="wTitle">Welcome to vert<b>x</b></h2>
       <ul>
@@ -32759,7 +32881,14 @@ Type "help" to see available commands.</pre>
   const tag = home.getElementById('tag'); let lastMsg = -1, wasHome = false;
   const newMsg = () => { let i; do { i = Math.floor(Math.random() * MSGS.length); } while (i === lastMsg); lastMsg = i; tag.textContent = MSGS[i]; };
   newMsg();
-  home.getElementById('deskClock').textContent = new Date().toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  const deskUpdateClock = () => {
+    const now = new Date();
+    home.getElementById('deskClock').textContent = now.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' });
+    home.getElementById('deskDate').textContent = now.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }).toUpperCase();
+    home.getElementById('deskTaskTime').textContent = now.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' });
+    home.getElementById('deskTaskDate').textContent = now.toLocaleDateString(undefined, { year: 'numeric', month: 'numeric', day: 'numeric' });
+  };
+  deskUpdateClock();
 
   /* ---------- drive the AMMAR engine ---------- */
   const go = text => { text = (text || '').trim(); if (!text) return; $('url').value = text; $('go').click(); };
@@ -35168,14 +35297,43 @@ Type "help" to see available commands.</pre>
   const deskTerminal = home.getElementById('deskTerminal');
   const deskTerminalInput = home.getElementById('deskTerminalInput');
   const deskTerminalOutput = home.getElementById('deskTerminalOutput');
+  const deskPanels = ['homeBgPop', 'deskQuickPanel', 'deskCalendar', 'deskNotifications'];
+  const deskHidePanels = () => deskPanels.forEach(id => { home.getElementById(id).hidden = true; });
+  const deskTogglePanel = id => {
+    const panel = home.getElementById(id), open = panel.hidden;
+    deskHidePanels();
+    panel.hidden = !open;
+  };
+  const deskRenderCalendar = () => {
+    const now = new Date(), year = now.getFullYear(), month = now.getMonth();
+    home.getElementById('deskCalendarTitle').textContent = now.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+    const start = new Date(year, month, 1).getDay(), count = new Date(year, month + 1, 0).getDate();
+    const days = ['S', 'M', 'T', 'W', 'T', 'F', 'S'].map(d => `<span class="desk-cal-dow">${d}</span>`);
+    for (let i = 0; i < start; i++) days.push('<span></span>');
+    for (let day = 1; day <= count; day++) days.push(`<span${day === now.getDate() ? ' class="today" aria-current="date"' : ''}>${day}</span>`);
+    home.getElementById('deskCalendarGrid').innerHTML = days.join('');
+  };
   const deskOpenApp = action => {
-    home.getElementById('homeBgPop').hidden = true;
-    if (action === 'search') { deskTerminal.hidden = true; home.getElementById('search').focus(); }
+    if (action === 'quicksettings') { deskTerminal.hidden = true; deskTogglePanel('deskQuickPanel'); return; }
+    if (action === 'calendar') { deskTerminal.hidden = true; deskRenderCalendar(); deskTogglePanel('deskCalendar'); return; }
+    if (action === 'notifications') { deskTerminal.hidden = true; deskTogglePanel('deskNotifications'); return; }
+    deskHidePanels();
+    deskTerminal.hidden = true;
+    if (action === 'search' || action === 'browser') { deskTerminal.hidden = true; home.getElementById('search').focus(); }
     else if (action === 'games') { deskTerminal.hidden = true; go('ammar://games'); }
     else if (action === 'youtube') { deskTerminal.hidden = true; go('https://youtube.com'); }
+    else if (action === 'movies') { deskTerminal.hidden = true; go('ammar://movies'); }
+    else if (action === 'anime') { deskTerminal.hidden = true; go('https://youtube.com/results?search_query=anime'); }
+    else if (action === 'music') { deskTerminal.hidden = true; go('ammar://music'); }
+    else if (action === 'store') { deskTerminal.hidden = true; go('ammar://extensions'); }
+    else if (action === 'settings') { deskTerminal.hidden = true; go('ammar://settings'); }
+    else if (action === 'mirrors') { deskTerminal.hidden = true; go('ammar://settings/connection'); }
+    else if (action === 'calculator') { deskTerminal.hidden = true; go('https://www.desmos.com/scientific'); }
+    else if (action === 'code') { deskTerminal.hidden = true; go('https://codepen.io'); }
+    else if (action === 'ai') { deskTerminal.hidden = true; q('aiBtn').click(); }
+    else if (action === 'files') { deskTerminal.hidden = true; home.getElementById('homeBgFile').click(); }
     else if (action === 'terminal') { deskTerminal.hidden = false; deskTerminalInput.focus(); }
     else if (action === 'wallpaper') {
-      deskTerminal.hidden = true;
       const pop = home.getElementById('homeBgPop');
       pop.hidden = !pop.hidden;
       if (!pop.hidden) hBgPanel(pop);
@@ -35982,8 +36140,7 @@ Type "help" to see available commands.</pre>
   setInterval(() => {
     if (homeHost.style.display === 'block') {
       wxRender(); wxFetch();
-      const clock = home.getElementById('deskClock');
-      if (clock) clock.textContent = new Date().toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+      deskUpdateClock();
     }
   }, 10000);
   /* ---------- home page background (personal, stored in this browser) ---------- */
